@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RIESGO DIGITAL — Zona Roja</title>
+<title>PRECAUCIÓN DIGITAL — Zona Amarilla</title>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
   :root {
-    --bg: #0f0808;
-    --bg2: #150a0a;
-    --red1: #ff1744;
-    --red2: #ff5252;
-    --red3: #ff8a80;
-    --red4: #d50000;
-    --red-dim: rgba(255,23,68,0.12);
-    --red-glow: rgba(255,23,68,0.35);
-    --text: #f5c0c0;
-    --text-bright: #ffe8e8;
-    --card-bg: rgba(20,10,10,0.88);
-    --border: rgba(255,23,68,0.2);
+    --bg: #0f0d08;
+    --bg2: #15120a;
+    --yellow1: #ffd600;
+    --yellow2: #ffab00;
+    --yellow3: #ffe57f;
+    --yellow4: #f9a825;
+    --yellow-dim: rgba(255,214,0,0.12);
+    --yellow-glow: rgba(255,214,0,0.35);
+    --text: #f5e6c0;
+    --text-bright: #fff8e1;
+    --card-bg: rgba(20,18,10,0.88);
+    --border: rgba(255,214,0,0.2);
   }
 
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -42,8 +42,8 @@
       0deg,
       transparent,
       transparent 2px,
-      rgba(255,23,68,0.012) 2px,
-      rgba(255,23,68,0.012) 4px
+      rgba(255,214,0,0.012) 2px,
+      rgba(255,214,0,0.012) 4px
     );
     pointer-events: none;
     z-index: 9999;
@@ -62,8 +62,8 @@
     top: 0; left: 0;
     width: 100%; height: 100%;
     background-image:
-      linear-gradient(rgba(255,23,68,0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,23,68,0.03) 1px, transparent 1px);
+      linear-gradient(rgba(255,214,0,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,214,0,0.03) 1px, transparent 1px);
     background-size: 60px 60px;
     z-index: 0;
     pointer-events: none;
@@ -83,7 +83,7 @@
     top: 0; left: 0;
     width: 100%;
     z-index: 100;
-    background: rgba(15,8,8,0.94);
+    background: rgba(15,13,8,0.94);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--border);
     padding: 0 20px;
@@ -100,8 +100,8 @@
     font-family: 'Orbitron', sans-serif;
     font-weight: 900;
     font-size: 1.2rem;
-    color: var(--red1);
-    text-shadow: 0 0 15px var(--red-glow);
+    color: var(--yellow1);
+    text-shadow: 0 0 15px var(--yellow-glow);
     letter-spacing: 3px;
     display: flex;
     align-items: center;
@@ -112,8 +112,8 @@
     animation: pulse-icon 2s ease-in-out infinite;
   }
   @keyframes pulse-icon {
-    0%,100% { opacity:1; text-shadow: 0 0 10px var(--red1); }
-    50% { opacity:0.7; text-shadow: 0 0 25px var(--red1); }
+    0%,100% { opacity:1; text-shadow: 0 0 10px var(--yellow1); }
+    50% { opacity:0.7; text-shadow: 0 0 25px var(--yellow1); }
   }
   .nav-links {
     display: flex;
@@ -135,11 +135,11 @@
     position: absolute;
     bottom: -4px; left: 0;
     width: 0; height: 2px;
-    background: var(--red1);
-    box-shadow: 0 0 8px var(--red1);
+    background: var(--yellow1);
+    box-shadow: 0 0 8px var(--yellow1);
     transition: width 0.3s;
   }
-  .nav-links a:hover { color: var(--red1); }
+  .nav-links a:hover { color: var(--yellow1); }
   .nav-links a:hover::after { width: 100%; }
 
   /* HERO */
@@ -157,36 +157,36 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: var(--red-dim);
+    background: var(--yellow-dim);
     border: 1px solid var(--border);
     padding: 8px 20px;
     border-radius: 50px;
     font-family: 'Orbitron', sans-serif;
     font-size: 0.65rem;
     letter-spacing: 3px;
-    color: var(--red1);
+    color: var(--yellow1);
     margin-bottom: 30px;
     animation: fadeInDown 0.8s ease-out;
   }
   .hero-badge .dot {
     width: 8px; height: 8px;
-    background: var(--red1);
+    background: var(--yellow1);
     border-radius: 50%;
-    animation: blink-dot 1.2s ease-in-out infinite;
-    box-shadow: 0 0 8px var(--red1);
+    animation: blink-dot 1.5s ease-in-out infinite;
+    box-shadow: 0 0 8px var(--yellow1);
   }
   @keyframes blink-dot {
     0%,100% { opacity:1; }
-    50% { opacity:0.2; }
+    50% { opacity:0.3; }
   }
   .hero h1 {
     font-family: 'Orbitron', sans-serif;
     font-size: clamp(2.5rem, 6vw, 4.5rem);
     font-weight: 900;
-    color: var(--red1);
+    color: var(--yellow1);
     line-height: 1.1;
     margin-bottom: 20px;
-    text-shadow: 0 0 40px rgba(255,23,68,0.25);
+    text-shadow: 0 0 40px rgba(255,214,0,0.25);
     animation: fadeInUp 1s ease-out;
   }
   .hero h1 span {
@@ -201,7 +201,7 @@
   .hero p {
     font-size: 1.15rem;
     color: var(--text);
-    max-width: 620px;
+    max-width: 600px;
     margin: 0 auto 40px;
     line-height: 1.7;
     animation: fadeInUp 1.2s ease-out;
@@ -211,8 +211,8 @@
     align-items: center;
     gap: 10px;
     background: transparent;
-    border: 2px solid var(--red1);
-    color: var(--red1);
+    border: 2px solid var(--yellow1);
+    color: var(--yellow1);
     padding: 14px 40px;
     font-family: 'Orbitron', sans-serif;
     font-size: 0.8rem;
@@ -230,14 +230,14 @@
     position: absolute;
     top: 0; left: -100%;
     width: 100%; height: 100%;
-    background: var(--red1);
+    background: var(--yellow1);
     transition: left 0.4s;
     z-index: -1;
   }
   .hero-cta:hover::before { left: 0; }
   .hero-cta:hover {
     color: var(--bg);
-    box-shadow: 0 0 30px var(--red-glow);
+    box-shadow: 0 0 30px var(--yellow-glow);
   }
   .hero-icon-deco {
     position: absolute;
@@ -245,13 +245,13 @@
     top: 50%;
     transform: translateY(-50%);
     font-size: 14rem;
-    color: rgba(255,23,68,0.025);
+    color: rgba(255,214,0,0.025);
     z-index: -1;
     animation: floatIcon 6s ease-in-out infinite;
   }
   @keyframes floatIcon {
     0%,100% { transform: translateY(-50%) rotate(0deg); }
-    50% { transform: translateY(-52%) rotate(-5deg); }
+    50% { transform: translateY(-52%) rotate(5deg); }
   }
 
   @keyframes fadeInUp {
@@ -276,7 +276,7 @@
     font-family: 'Orbitron', sans-serif;
     font-size: 0.65rem;
     letter-spacing: 4px;
-    color: var(--red1);
+    color: var(--yellow1);
     text-transform: uppercase;
     display: flex;
     align-items: center;
@@ -287,7 +287,7 @@
   .section-tag::before, .section-tag::after {
     content: '';
     width: 40px; height: 1px;
-    background: var(--red1);
+    background: var(--yellow1);
     opacity: 0.5;
   }
   .section-title {
@@ -306,9 +306,9 @@
     opacity: 0.8;
   }
 
-  /* DANGER STRIP */
-  .danger-strip {
-    background: linear-gradient(90deg, transparent, rgba(255,23,68,0.06), transparent);
+  /* WARNING STRIP */
+  .warning-strip {
+    background: linear-gradient(90deg, transparent, rgba(255,214,0,0.06), transparent);
     border-top: 1px solid var(--border);
     border-bottom: 1px solid var(--border);
     padding: 40px 20px;
@@ -316,22 +316,22 @@
     position: relative;
     overflow: hidden;
   }
-  .danger-strip::before {
+  .warning-strip::before {
     content: '';
     position: absolute;
     top: 0; left: -100%;
     width: 50%; height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255,23,68,0.04), transparent);
+    background: linear-gradient(90deg, transparent, rgba(255,214,0,0.04), transparent);
     animation: stripSweep 4s ease-in-out infinite;
   }
   @keyframes stripSweep {
     0% { left: -50%; }
     100% { left: 150%; }
   }
-  .danger-strip h3 {
+  .warning-strip h3 {
     font-family: 'Orbitron', sans-serif;
     font-size: 1rem;
-    color: var(--red1);
+    color: var(--yellow1);
     letter-spacing: 4px;
     position: relative;
     display: flex;
@@ -339,20 +339,20 @@
     justify-content: center;
     gap: 12px;
   }
-  .danger-strip p {
+  .warning-strip p {
     margin-top: 10px;
     font-size: 0.95rem;
     opacity: 0.7;
     position: relative;
   }
 
-  /* RISK CARDS */
-  .risk-grid {
+  /* CAUTION CARDS */
+  .caution-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 24px;
   }
-  .risk-card {
+  .caution-card {
     background: var(--card-bg);
     border: 1px solid var(--border);
     border-radius: 16px;
@@ -364,40 +364,40 @@
     transform-style: preserve-3d;
     perspective: 800px;
   }
-  .risk-card::before {
+  .caution-card::before {
     content: '';
     position: absolute;
     top: 0; left: 0;
     width: 100%; height: 3px;
-    background: linear-gradient(90deg, transparent, var(--red1), transparent);
+    background: linear-gradient(90deg, transparent, var(--yellow1), transparent);
     opacity: 0;
     transition: opacity 0.5s;
   }
-  .risk-card:hover::before { opacity: 1; }
-  .risk-card:hover {
-    border-color: var(--red1);
-    box-shadow: 0 0 40px rgba(255,23,68,0.1), inset 0 0 40px rgba(255,23,68,0.02);
+  .caution-card:hover::before { opacity: 1; }
+  .caution-card:hover {
+    border-color: var(--yellow1);
+    box-shadow: 0 0 40px rgba(255,214,0,0.1), inset 0 0 40px rgba(255,214,0,0.02);
     transform: translateY(-6px);
   }
-  .risk-card .card-icon {
+  .caution-card .card-icon {
     width: 60px; height: 60px;
     border-radius: 14px;
-    background: var(--red-dim);
+    background: var(--yellow-dim);
     border: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 1.5rem;
-    color: var(--red1);
+    color: var(--yellow1);
     margin-bottom: 20px;
     transition: all 0.4s;
   }
-  .risk-card:hover .card-icon {
-    background: rgba(255,23,68,0.2);
-    box-shadow: 0 0 20px var(--red-glow);
+  .caution-card:hover .card-icon {
+    background: rgba(255,214,0,0.2);
+    box-shadow: 0 0 20px var(--yellow-glow);
     transform: scale(1.1);
   }
-  .risk-card h3 {
+  .caution-card h3 {
     font-family: 'Orbitron', sans-serif;
     font-size: 1rem;
     font-weight: 700;
@@ -405,53 +405,53 @@
     margin-bottom: 10px;
     letter-spacing: 1px;
   }
-  .risk-card p {
+  .caution-card p {
     font-size: 0.95rem;
     line-height: 1.7;
     color: var(--text);
     opacity: 0.8;
   }
-  .risk-card .danger-badge {
+  .caution-card .warn-badge {
     position: absolute;
     top: 20px; right: 20px;
     width: 32px; height: 32px;
     border-radius: 50%;
-    background: var(--red-dim);
-    border: 1px solid var(--red1);
+    background: var(--yellow-dim);
+    border: 1px solid var(--yellow1);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--red1);
-    font-size: 0.85rem;
+    color: var(--yellow1);
+    font-size: 0.75rem;
     opacity: 0;
     transform: scale(0.5);
     transition: all 0.4s;
   }
-  .risk-card:hover .danger-badge {
+  .caution-card:hover .warn-badge {
     opacity: 1;
     transform: scale(1);
   }
-  .risk-card .card-detail {
+  .caution-card .card-detail {
     max-height: 0;
     overflow: hidden;
     transition: max-height 0.5s ease, margin-top 0.5s ease;
     margin-top: 0;
   }
-  .risk-card.active .card-detail {
-    max-height: 500px;
+  .caution-card.active .card-detail {
+    max-height: 400px;
     margin-top: 16px;
   }
   .card-detail-inner {
     padding: 16px;
-    background: rgba(255,23,68,0.04);
-    border: 1px solid rgba(255,23,68,0.15);
+    background: rgba(255,214,0,0.04);
+    border: 1px solid rgba(255,214,0,0.15);
     border-radius: 10px;
     font-size: 0.88rem;
     line-height: 1.7;
     color: var(--text);
   }
   .card-detail-inner strong {
-    color: var(--red1);
+    color: var(--yellow1);
   }
   .card-expand-hint {
     display: flex;
@@ -459,19 +459,157 @@
     gap: 6px;
     margin-top: 14px;
     font-size: 0.75rem;
-    color: var(--red2);
+    color: var(--yellow4);
     letter-spacing: 1px;
     font-family: 'Orbitron', sans-serif;
     transition: all 0.3s;
   }
-  .risk-card:hover .card-expand-hint { color: var(--red1); }
-  .risk-card.active .card-expand-hint .hint-text::after { content: 'CERRAR'; }
-  .risk-card:not(.active) .card-expand-hint .hint-text::after { content: 'MAS INFO'; }
+  .caution-card:hover .card-expand-hint { color: var(--yellow1); }
+  .caution-card.active .card-expand-hint .hint-text::after { content: 'CERRAR'; }
+  .caution-card:not(.active) .card-expand-hint .hint-text::after { content: 'MÁS INFO'; }
 
-  /* SIGNS ROW */
+  /* EMAIL ANALYZER */
+  .email-section {
+    background: linear-gradient(180deg, transparent, rgba(255,214,0,0.025), transparent);
+  }
+  .email-box {
+    max-width: 750px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+  }
+  .email-header {
+    background: rgba(255,214,0,0.06);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .email-header .dot-row {
+    display: flex; gap: 6px;
+  }
+  .email-header .dot-row span {
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: rgba(255,214,0,0.2);
+  }
+  .email-header .email-title-bar {
+    flex: 1;
+    background: rgba(0,0,0,0.3);
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.8rem;
+    color: var(--text);
+    opacity: 0.5;
+  }
+  .email-body-area {
+    padding: 30px;
+  }
+  .email-field {
+    margin-bottom: 16px;
+  }
+  .email-field label {
+    display: block;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+    color: var(--yellow1);
+    opacity: 0.7;
+    margin-bottom: 6px;
+  }
+  .email-field input, .email-field textarea {
+    width: 100%;
+    padding: 12px 16px;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text-bright);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  .email-field input:focus, .email-field textarea:focus {
+    border-color: var(--yellow1);
+  }
+  .email-field textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+  .analyze-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--yellow1);
+    color: var(--bg);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+  }
+  .analyze-btn:hover {
+    background: var(--yellow3);
+    box-shadow: 0 0 25px var(--yellow-glow);
+  }
+  .email-result {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    display: none;
+    text-align: left;
+    animation: fadeInUp 0.5s ease-out;
+  }
+  .email-result.show { display: block; }
+  .email-result.caution {
+    background: rgba(255,214,0,0.06);
+    border: 1px solid rgba(255,214,0,0.25);
+  }
+  .email-result.clean {
+    background: rgba(0,255,65,0.06);
+    border: 1px solid rgba(0,255,65,0.25);
+  }
+  .result-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .result-header.caution-text { color: var(--yellow1); }
+  .result-header.clean-text { color: #00ff41; }
+  .result-body {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: var(--text);
+  }
+  .result-body ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 8px;
+  }
+  .result-body ul li {
+    padding: 4px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .result-body ul li i { margin-top: 4px; font-size: 0.75rem; }
+
+  /* SIGNS SECTION */
   .signs-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 20px;
     margin-top: 60px;
   }
@@ -490,27 +628,27 @@
     position: absolute;
     bottom: 0; left: 0;
     width: 100%; height: 2px;
-    background: linear-gradient(90deg, transparent, var(--red1), transparent);
+    background: linear-gradient(90deg, transparent, var(--yellow1), transparent);
     transform: scaleX(0);
     transition: transform 0.5s;
   }
   .sign-item:hover::after { transform: scaleX(1); }
   .sign-item:hover {
-    border-color: rgba(255,23,68,0.4);
+    border-color: rgba(255,214,0,0.4);
     transform: translateY(-4px);
   }
   .sign-num {
     font-family: 'Orbitron', sans-serif;
     font-size: 2.5rem;
     font-weight: 900;
-    color: rgba(255,23,68,0.08);
+    color: rgba(255,214,0,0.08);
     margin-bottom: 8px;
   }
   .sign-item h4 {
     font-family: 'Orbitron', sans-serif;
     font-size: 0.8rem;
     font-weight: 700;
-    color: var(--red1);
+    color: var(--yellow1);
     letter-spacing: 2px;
     margin-bottom: 10px;
   }
@@ -520,8 +658,8 @@
     opacity: 0.75;
   }
 
-  /* SCAM VISUAL */
-  .scam-visual {
+  /* PHISHING VISUAL */
+  .phish-visual {
     display: flex;
     align-items: stretch;
     justify-content: center;
@@ -530,7 +668,7 @@
     max-width: 1000px;
     flex-wrap: wrap;
   }
-  .scam-step {
+  .phish-step {
     background: var(--card-bg);
     border: 1px solid var(--border);
     border-radius: 14px;
@@ -542,197 +680,138 @@
     transition: all 0.4s;
     position: relative;
   }
-  .scam-step:hover {
-    border-color: var(--red1);
-    box-shadow: 0 0 30px rgba(255,23,68,0.08);
+  .phish-step:hover {
+    border-color: var(--yellow1);
+    box-shadow: 0 0 30px rgba(255,214,0,0.08);
     transform: scale(1.05);
   }
-  .scam-step .step-icon {
+  .phish-step .step-icon {
     font-size: 2rem;
-    color: var(--red1);
+    color: var(--yellow1);
     margin-bottom: 14px;
   }
-  .scam-step h4 {
+  .phish-step h4 {
     font-family: 'Orbitron', sans-serif;
     font-size: 0.7rem;
     color: var(--text-bright);
     letter-spacing: 1px;
     margin-bottom: 8px;
   }
-  .scam-step p {
+  .phish-step p {
     font-size: 0.8rem;
     line-height: 1.6;
     opacity: 0.65;
   }
-  .scam-arrow {
+  .phish-arrow {
     font-size: 1.3rem;
-    color: var(--red1);
+    color: var(--yellow1);
     opacity: 0.25;
     display: flex;
     align-items: center;
     padding: 0 6px;
   }
 
-  /* QUIZ */
-  .quiz-section {
-    background: linear-gradient(180deg, transparent, rgba(255,23,68,0.025), transparent);
+  /* LINK CHECKER */
+  .link-section {
+    background: linear-gradient(180deg, transparent, rgba(255,214,0,0.02), transparent);
   }
-  .quiz-box {
-    max-width: 750px;
+  .link-box {
+    max-width: 700px;
     margin: 0 auto;
     background: var(--card-bg);
     border: 1px solid var(--border);
     border-radius: 20px;
-    overflow: hidden;
+    padding: 50px 40px;
+    text-align: center;
     position: relative;
-  }
-  .quiz-header {
-    background: rgba(255,23,68,0.06);
-    border-bottom: 1px solid var(--border);
-    padding: 20px 30px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .quiz-header h3 {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 0.9rem;
-    color: var(--text-bright);
-    letter-spacing: 1px;
-  }
-  .quiz-progress {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .quiz-progress span {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 0.65rem;
-    color: var(--red1);
-    letter-spacing: 1px;
-  }
-  .quiz-progress-bar {
-    width: 80px; height: 4px;
-    background: rgba(255,255,255,0.05);
-    border-radius: 2px;
     overflow: hidden;
   }
-  .quiz-progress-fill {
-    height: 100%;
-    background: var(--red1);
-    border-radius: 2px;
-    transition: width 0.5s;
+  .link-box::before {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: conic-gradient(from 0deg, transparent, rgba(255,214,0,0.04), transparent, rgba(255,214,0,0.04), transparent);
+    animation: rotateBg 12s linear infinite;
   }
-  .quiz-body {
-    padding: 40px 30px;
+  @keyframes rotateBg {
+    to { transform: rotate(360deg); }
   }
-  .quiz-question {
-    font-size: 1.15rem;
-    font-weight: 600;
-    color: var(--text-bright);
-    margin-bottom: 24px;
-    line-height: 1.5;
-  }
-  .quiz-options {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-  .quiz-option {
-    padding: 16px 20px;
-    background: rgba(0,0,0,0.3);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    cursor: pointer;
-    transition: all 0.3s;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    font-size: 0.95rem;
-    color: var(--text);
-  }
-  .quiz-option:hover {
-    border-color: var(--red1);
-    background: rgba(255,23,68,0.05);
-  }
-  .quiz-option .opt-letter {
-    width: 32px; height: 32px;
-    border-radius: 8px;
-    background: var(--red-dim);
-    border: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  .link-box > * { position: relative; z-index: 1; }
+  .link-box h3 {
     font-family: 'Orbitron', sans-serif;
-    font-size: 0.7rem;
-    font-weight: 700;
-    color: var(--red1);
-    flex-shrink: 0;
-    transition: all 0.3s;
+    font-size: 1.3rem;
+    color: var(--text-bright);
+    margin-bottom: 8px;
   }
-  .quiz-option:hover .opt-letter {
-    background: rgba(255,23,68,0.2);
-  }
-  .quiz-option.correct {
-    border-color: #00ff41;
-    background: rgba(0,255,65,0.06);
-  }
-  .quiz-option.correct .opt-letter {
-    background: rgba(0,255,65,0.2);
-    border-color: #00ff41;
-    color: #00ff41;
-  }
-  .quiz-option.wrong {
-    border-color: var(--red1);
-    background: rgba(255,23,68,0.08);
-  }
-  .quiz-option.wrong .opt-letter {
-    background: rgba(255,23,68,0.3);
-    border-color: var(--red1);
-  }
-  .quiz-option.disabled {
-    pointer-events: none;
-    opacity: 0.5;
-  }
-  .quiz-feedback {
-    margin-top: 20px;
-    padding: 16px;
-    border-radius: 10px;
-    display: none;
+  .link-box .sub {
     font-size: 0.9rem;
-    line-height: 1.7;
-    animation: fadeInUp 0.4s ease-out;
+    color: var(--text);
+    opacity: 0.6;
+    margin-bottom: 30px;
   }
-  .quiz-feedback.show { display: block; }
-  .quiz-feedback.correct-fb {
-    background: rgba(0,255,65,0.06);
-    border: 1px solid rgba(0,255,65,0.2);
-    color: #00ff41;
+  .link-input-wrap {
+    display: flex;
+    gap: 0;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.3s;
+    background: rgba(0,0,0,0.4);
   }
-  .quiz-feedback.wrong-fb {
-    background: rgba(255,23,68,0.06);
-    border: 1px solid rgba(255,23,68,0.2);
-    color: var(--red2);
+  .link-input-wrap:focus-within {
+    border-color: var(--yellow1);
+    box-shadow: 0 0 20px rgba(255,214,0,0.1);
   }
-  .quiz-next {
-    margin-top: 20px;
-    padding: 12px 28px;
-    background: var(--red1);
+  .link-input-wrap input {
+    flex: 1;
+    padding: 16px 20px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-bright);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+  }
+  .link-input-wrap input::placeholder {
+    color: rgba(245,230,192,0.25);
+  }
+  .link-btn {
+    padding: 16px 28px;
+    background: var(--yellow1);
     color: var(--bg);
     font-family: 'Orbitron', sans-serif;
     font-size: 0.7rem;
     font-weight: 700;
     letter-spacing: 2px;
     border: none;
-    border-radius: 8px;
     cursor: pointer;
     transition: all 0.3s;
-    display: none;
   }
-  .quiz-next.show { display: inline-flex; align-items: center; gap: 8px; }
-  .quiz-next:hover {
-    background: var(--red3);
-    box-shadow: 0 0 20px var(--red-glow);
+  .link-btn:hover {
+    background: var(--yellow3);
+    box-shadow: 0 0 20px var(--yellow-glow);
+  }
+  .link-result {
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 12px;
+    display: none;
+    text-align: left;
+    animation: fadeInUp 0.5s ease-out;
+  }
+  .link-result.show { display: block; }
+  .link-result.warning {
+    background: rgba(255,214,0,0.06);
+    border: 1px solid rgba(255,214,0,0.25);
+  }
+  .link-result.safe {
+    background: rgba(0,255,65,0.06);
+    border: 1px solid rgba(0,255,65,0.25);
+  }
+  .link-result.danger {
+    background: rgba(255,50,50,0.06);
+    border: 1px solid rgba(255,50,50,0.25);
   }
 
   /* STATS */
@@ -751,15 +830,15 @@
     transition: all 0.4s;
   }
   .stat-item:hover {
-    border-color: var(--red1);
+    border-color: var(--yellow1);
     transform: translateY(-4px);
   }
   .stat-num {
     font-family: 'Orbitron', sans-serif;
     font-size: 2.2rem;
     font-weight: 900;
-    color: var(--red1);
-    text-shadow: 0 0 20px var(--red-glow);
+    color: var(--yellow1);
+    text-shadow: 0 0 20px var(--yellow-glow);
   }
   .stat-label {
     font-size: 0.82rem;
@@ -767,115 +846,6 @@
     opacity: 0.6;
     letter-spacing: 1px;
   }
-
-  /* DAMAGE METER */
-  .damage-box {
-    max-width: 600px;
-    margin: 0 auto;
-    background: var(--card-bg);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 50px 40px;
-  }
-  .damage-box h3 {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 1.2rem;
-    color: var(--text-bright);
-    margin-bottom: 8px;
-    text-align: center;
-  }
-  .damage-box .sub {
-    font-size: 0.88rem;
-    text-align: center;
-    opacity: 0.6;
-    margin-bottom: 30px;
-  }
-  .scenario-btns {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .scenario-btn {
-    width: 100%;
-    padding: 14px 20px;
-    background: rgba(0,0,0,0.3);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    color: var(--text);
-    font-family: 'Rajdhani', sans-serif;
-    font-size: 0.95rem;
-    cursor: pointer;
-    transition: all 0.3s;
-    text-align: left;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .scenario-btn:hover {
-    border-color: var(--red1);
-    background: rgba(255,23,68,0.05);
-  }
-  .scenario-btn .sc-icon {
-    width: 36px; height: 36px;
-    border-radius: 8px;
-    background: var(--red-dim);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--red1);
-    font-size: 0.9rem;
-    flex-shrink: 0;
-  }
-  .damage-result {
-    margin-top: 24px;
-    padding: 24px;
-    border-radius: 12px;
-    display: none;
-    animation: fadeInUp 0.5s ease-out;
-  }
-  .damage-result.show { display: block; }
-  .damage-result.low {
-    background: rgba(255,214,0,0.06);
-    border: 1px solid rgba(255,214,0,0.2);
-  }
-  .damage-result.medium {
-    background: rgba(255,140,0,0.06);
-    border: 1px solid rgba(255,140,0,0.2);
-  }
-  .damage-result.critical {
-    background: rgba(255,23,68,0.08);
-    border: 1px solid rgba(255,23,68,0.25);
-  }
-  .damage-level {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 0.85rem;
-    font-weight: 700;
-    margin-bottom: 12px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .damage-level.low-text { color: #ffd600; }
-  .damage-level.medium-text { color: #ff8c00; }
-  .damage-level.critical-text { color: var(--red1); }
-  .damage-bar {
-    height: 8px;
-    background: rgba(255,255,255,0.05);
-    border-radius: 4px;
-    overflow: hidden;
-    margin-bottom: 14px;
-  }
-  .damage-bar-fill {
-    height: 100%;
-    border-radius: 4px;
-    transition: width 1s ease;
-  }
-  .damage-text {
-    font-size: 0.88rem;
-    line-height: 1.7;
-    color: var(--text);
-  }
-  .damage-text strong { color: var(--red1); }
 
   /* TIMELINE */
   .timeline {
@@ -890,7 +860,7 @@
     left: 24px; top: 0;
     width: 2px;
     height: 100%;
-    background: linear-gradient(180deg, var(--red1), rgba(255,23,68,0.1));
+    background: linear-gradient(180deg, var(--yellow1), rgba(255,214,0,0.1));
   }
   .timeline-item {
     position: relative;
@@ -909,8 +879,8 @@
     width: 16px; height: 16px;
     border-radius: 50%;
     background: var(--bg);
-    border: 2px solid var(--red1);
-    box-shadow: 0 0 12px var(--red-glow);
+    border: 2px solid var(--yellow1);
+    box-shadow: 0 0 12px var(--yellow-glow);
     z-index: 2;
   }
   .timeline-dot::after {
@@ -919,7 +889,7 @@
     top: 4px; left: 4px;
     width: 4px; height: 4px;
     border-radius: 50%;
-    background: var(--red1);
+    background: var(--yellow1);
   }
   .timeline-item h4 {
     font-family: 'Orbitron', sans-serif;
@@ -961,17 +931,17 @@
   }
   .toast {
     padding: 14px 24px;
-    background: rgba(15,8,8,0.95);
-    border: 1px solid var(--red1);
+    background: rgba(15,13,8,0.95);
+    border: 1px solid var(--yellow1);
     border-radius: 10px;
-    color: var(--red1);
+    color: var(--yellow1);
     font-family: 'Orbitron', sans-serif;
     font-size: 0.7rem;
     letter-spacing: 1px;
     display: flex;
     align-items: center;
     gap: 10px;
-    box-shadow: 0 0 20px rgba(255,23,68,0.15);
+    box-shadow: 0 0 20px rgba(255,214,0,0.15);
     animation: slideInToast 0.4s ease-out;
   }
   @keyframes slideInToast {
@@ -979,6 +949,7 @@
     to { opacity:1; transform:translateX(0); }
   }
 
+  /* SCROLL REVEAL */
   .reveal {
     opacity: 0;
     transform: translateY(40px);
@@ -989,61 +960,41 @@
     transform: translateY(0);
   }
 
+  /* CURSOR GLOW */
   .cursor-glow {
     position: fixed;
     width: 300px; height: 300px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(255,23,68,0.05), transparent 70%);
+    background: radial-gradient(circle, rgba(255,214,0,0.05), transparent 70%);
     pointer-events: none;
     z-index: 0;
     transform: translate(-50%, -50%);
   }
 
-  /* QUIZ COMPLETE */
-  .quiz-complete {
-    text-align: center;
-    padding: 40px 20px;
-    display: none;
-  }
-  .quiz-complete.show { display: block; }
-  .quiz-score {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 4rem;
-    font-weight: 900;
-    margin-bottom: 10px;
-  }
-  .quiz-score-msg {
-    font-size: 1.1rem;
-    margin-bottom: 20px;
-    opacity: 0.8;
-  }
-  .quiz-restart {
-    padding: 12px 28px;
-    background: transparent;
-    border: 2px solid var(--red1);
-    color: var(--red1);
-    font-family: 'Orbitron', sans-serif;
-    font-size: 0.7rem;
-    letter-spacing: 2px;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s;
-  }
-  .quiz-restart:hover {
-    background: var(--red1);
-    color: var(--bg);
-  }
-
+  /* RESPONSIVE */
   @media (max-width: 768px) {
     .nav-links { display: none; }
     .hero-icon-deco { display: none; }
-    .risk-grid { grid-template-columns: 1fr; }
-    .scam-visual { flex-direction: column; align-items: center; }
-    .scam-arrow { transform: rotate(90deg); }
-    .damage-box, .quiz-box { padding: 30px 20px; }
+    .caution-grid { grid-template-columns: 1fr; }
+    .phish-visual { flex-direction: column; align-items: center; }
+    .phish-arrow { transform: rotate(90deg); }
+    .link-box, .email-box { padding: 30px 20px; }
     .timeline { padding-left: 40px; }
     .timeline::before { left: 14px; }
     .timeline-dot { left: -34px; }
+  }
+
+  /* Pulse ring animation for hero icon */
+  .pulse-ring {
+    position: absolute;
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,214,0,0.15);
+    animation: pulseRing 3s ease-out infinite;
+  }
+  @keyframes pulseRing {
+    0% { transform: scale(0.8); opacity: 0.6; }
+    100% { transform: scale(2.5); opacity: 0; }
   }
 </style>
 </head>
@@ -1057,15 +1008,15 @@
 <nav>
   <div class="nav-inner">
     <div class="nav-logo">
-      <i class="fas fa-skull-crossbones"></i>
-      CYBERTHREAT
+      <i class="fas fa-triangle-exclamation"></i>
+      CYBERALERT
     </div>
     <ul class="nav-links">
-      <li><a href="#risks">Riesgos</a></li>
-      <li><a href="#scam">Estafas</a></li>
-      <li><a href="#damage">Daño</a></li>
-      <li><a href="#quiz">Cuestionario</a></li>
-      <li><a href="#protect">Protección</a></li>
+      <li><a href="#caution">Precauciones</a></li>
+      <li><a href="#email">Analizar Email</a></li>
+      <li><a href="#phishing">Phishing</a></li>
+      <li><a href="#links">Enlaces</a></li>
+      <li><a href="#tips">Consejos</a></li>
     </ul>
   </div>
 </nav>
@@ -1075,371 +1026,351 @@
   <div class="container hero-content">
     <div class="hero-badge">
       <span class="dot"></span>
-      NIVEL DE ALERTA: RIESGO CRITICO
+      NIVEL DE ALERTA: PRECAUCION
     </div>
     <h1>
-      ZONA ROJA
-      <span>COMPORTAMIENTOS QUE PONEN EN RIESGO TU VIDA DIGITAL</span>
+      ZONA AMARILLA
+      <span>RECONOCE LAS SENALES DE ALERTA</span>
     </h1>
-    <p>Estas son las acciones y situaciones de maximo riesgo. Si las cometes, estas expuesto a robo de identidad, perdida de datos y estafas. Identificarlas es el primer paso para evitarlas.</p>
-    <a href="#risks" class="hero-cta">
-      CONOCER LOS RIESGOS
+    <p>No todo lo que parece seguro lo es. Aprende a identificar las senales de precaucion en el mundo digital antes de que sea demasiado tarde.</p>
+    <a href="#caution" class="hero-cta">
+      IDENTIFICAR RIESGOS
       <i class="fas fa-arrow-down"></i>
     </a>
   </div>
   <div class="hero-icon-deco">
-    <i class="fas fa-skull-crossbones"></i>
+    <i class="fas fa-triangle-exclamation"></i>
   </div>
 </section>
 
-<!-- DANGER STRIP -->
-<div class="danger-strip">
+<!-- WARNING STRIP -->
+<div class="warning-strip">
   <div class="container">
     <h3>
-      <i class="fas fa-ban"></i>
-      ROJO = RIESGO
-      <i class="fas fa-ban"></i>
+      <i class="fas fa-exclamation-triangle"></i>
+      AMARILLO = PRECAUCION
+      <i class="fas fa-exclamation-triangle"></i>
     </h3>
-    <p>Estas acciones comprometen tu seguridad de forma directa. Evitarlas no es opcional, es obligatorio.</p>
+    <p>Estas situaciones requieren atencion y verificacion antes de actuar. No son peligro inminente, pero si senales de alerta.</p>
   </div>
 </div>
 
-<!-- RISK CARDS -->
-<section id="risks">
+<!-- CAUTION CARDS -->
+<section id="caution">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-tag">Comportamientos de riesgo critico</div>
-      <h2 class="section-title">Lo que NUNCA debes hacer</h2>
-      <p class="section-sub">Estos comportamientos te exponen directamente a ataques, robo de informacion y estafas. Cada uno representa una puerta abierta a los ciberdelincuentes.</p>
+      <div class="section-tag">Indicadores de precaucion</div>
+      <h2 class="section-title">Senales que deben alertarte</h2>
+      <p class="section-sub">Estas son las situaciones de precaucion que debes reconocer para evitar convertir una alerta en un problema real.</p>
     </div>
 
-    <div class="risk-grid">
+    <div class="caution-grid">
       <!-- Card 1 -->
-      <div class="risk-card reveal" onclick="toggleCard(this)">
-        <div class="danger-badge"><i class="fas fa-xmark"></i></div>
-        <div class="card-icon"><i class="fas fa-share-nodes"></i></div>
-        <h3>Compartir Contrasenas</h3>
-        <p>Dar tus contrasenas a otras personas, incluso de confianza, elimina tu control sobre quien accede a tus cuentas y datos.</p>
+      <div class="caution-card reveal" onclick="toggleCard(this)">
+        <div class="warn-badge"><i class="fas fa-exclamation"></i></div>
+        <div class="card-icon"><i class="fas fa-envelope-open-text"></i></div>
+        <h3>Correos Electronicos Desconocidos</h3>
+        <p>Recibir correos de remitentes que no reconoces es una senal de precaucion. No todos son maliciosos, pero merecen verificacion.</p>
         <div class="card-expand-hint">
           <i class="fas fa-chevron-down"></i>
           <span class="hint-text"></span>
         </div>
         <div class="card-detail">
           <div class="card-detail-inner">
-            <strong>Por que es de maximo riesgo:</strong><br>
-            • Pierdes el control: no sabes si la otra persona la guarda de forma segura<br>
-            • Pueden compartirla con terceros sin tu conocimiento<br>
-            • Si esa persona es atacada, tu cuenta tambien queda expuesta<br>
-            • Reutilzar la misma contrasena en varios sitios multiplica el dano<br><br>
-            <strong>Que hacer en su lugar:</strong> Usa un gestor de contrasenas para compartir acceso sin revelar la contrasena. Muchos gestores tienen funciones de "compartir" seguras.
+            <strong>Que verificar:</strong><br>
+            • La direccion del remitente (no solo el nombre visible)<br>
+            • Errores ortograficos o gramaticales fuera de lo comun<br>
+            • Saludos genericos como "Estimado usuario" en lugar de tu nombre<br>
+            • Archivos adjuntos inesperados o enlaces dentro del mensaje<br><br>
+            <strong>Que hacer:</strong> No clickees enlaces ni descargues adjuntos. Verifica el remitente por otro canal si el mensaje parece legitimo pero sospechoso.
           </div>
         </div>
       </div>
 
       <!-- Card 2 -->
-      <div class="risk-card reveal" onclick="toggleCard(this)">
-        <div class="danger-badge"><i class="fas fa-xmark"></i></div>
-        <div class="card-icon"><i class="fas fa-hand-holding-dollar"></i></div>
-        <h3>Caer en Estafas</h3>
-        <p>Las estafas digitales pueden robar tu dinero, tus datos o tu identidad. Van desde ofertas falsas hasta inversiones fraudulentas.</p>
+      <div class="caution-card reveal" onclick="toggleCard(this)">
+        <div class="warn-badge"><i class="fas fa-exclamation"></i></div>
+        <div class="card-icon"><i class="fas fa-link"></i></div>
+        <h3>Enlaces Sospechosos</h3>
+        <p>Los enlaces que no coinciden con lo que dicen ser o que te llevan a URLs inesperadas son una senal clara de precaucion.</p>
         <div class="card-expand-hint">
           <i class="fas fa-chevron-down"></i>
           <span class="hint-text"></span>
         </div>
         <div class="card-detail">
           <div class="card-detail-inner">
-            <strong>Tipos de estafas mas comunes:</strong><br>
-            • Estafa romantica: alguien finge interes emocional para pedir dinero<br>
-            • Estafa de inversiones: promesas de ganancias rapidas y seguras (cripto, forex)<br>
-            • Estafa de soporte falso: te llaman diciendo que tu PC esta infectada<br>
-            • Estafa de compra-venta: productos que nunca llegan o pagos falsos<br><br>
-            <strong>Regla fundamental:</strong> Si alguien te pide dinero, datos bancarios o acceso a tu dispositivo, es una estafa hasta que se demuestre lo contrario.
+            <strong>Como detectarlos:</strong><br>
+            • Pasa el cursor sobre el enlace sin hacer clic para ver la URL real<br>
+            • Verifica que el dominio coincida con el sitio que dice ser<br>
+            • Desconfia de URLs acortadas (bit.ly, tinyurl) en correos sospechosos<br>
+            • Busca caracteres extra o dominios que imitan a otros (faceb00k.com)<br><br>
+            <strong>Regla de oro:</strong> Si un enlace te genera duda, no lo abras. Escribe manualmente la URL en tu navegador.
           </div>
         </div>
       </div>
 
       <!-- Card 3 -->
-      <div class="risk-card reveal" onclick="toggleCard(this)">
-        <div class="danger-badge"><i class="fas fa-xmark"></i></div>
-        <div class="card-icon"><i class="fas fa-camera"></i></div>
-        <h3>Compartir Informacion Personal</h3>
-        <p>Publicar datos como tu direccion, telefono, ubicacion en tiempo real o datos financieros en redes sociales te hace un blanco facil.</p>
+      <div class="caution-card reveal" onclick="toggleCard(this)">
+        <div class="warn-badge"><i class="fas fa-exclamation"></i></div>
+        <div class="card-icon"><i class="fas fa-wifi"></i></div>
+        <h3>Redes WiFi Publicas</h3>
+        <p>Conectarte a redes WiFi abiertas en cafes, aeropuertos o centros comerciales expone tu trafico a posibles interceptaciones.</p>
         <div class="card-expand-hint">
           <i class="fas fa-chevron-down"></i>
           <span class="hint-text"></span>
         </div>
         <div class="card-detail">
           <div class="card-detail-inner">
-            <strong>Que nunca debes publicar:</strong><br>
-            • Direccion de tu domicilio o lugar de trabajo<br>
-            • Numero de telefono personal<br>
-            • Fotos de documentos (DNI, pasaporte, tarjetas)<br>
-            • Ubicacion en tiempo real ("Estoy de vacaciones en...")<br>
-            • Datos financieros o numeros de cuenta<br><br>
-            <strong>Consecuencias reales:</strong> Stalking, robo de identidad, allanamiento (si saben que no estas en casa), suplantacion en servicios gubernamentales.
+            <strong>Por que es precaucion:</strong> En una red publica, otros usuarios pueden interceptar tu trafico si no esta cifrado.<br><br>
+            <strong>Que evitar en WiFi publico:</strong><br>
+            • Acceder a tu banca en linea<br>
+            • Ingresar contrasenas en sitios sin HTTPS<br>
+            • Realizar compras o transacciones financieras<br><br>
+            <strong>Como protegerte:</strong> Usa una VPN, confirma que los sitios usen HTTPS, y olvidaa la red cuando termines.
           </div>
         </div>
       </div>
 
       <!-- Card 4 -->
-      <div class="risk-card reveal" onclick="toggleCard(this)">
-        <div class="danger-badge"><i class="fas fa-xmark"></i></div>
-        <div class="card-icon"><i class="fas fa-file-arrow-down"></i></div>
-        <h3>Descargar Archivos de Fuentes Ilegales</h3>
-        <p>Descargar software pirateado, cracks, o archivos de sitios no oficiales es una de las formas mas rapidas de infectar tu dispositivo con malware.</p>
+      <div class="caution-card reveal" onclick="toggleCard(this)">
+        <div class="warn-badge"><i class="fas fa-exclamation"></i></div>
+        <div class="card-icon"><i class="fas fa-bell"></i></div>
+        <h3>Notificaciones de Seguridad Falsas</h3>
+        <p>Las alertas emergentes que dicen "Tu dispositivo esta infectado" o "Tu cuenta ha sido comprometida" suelen ser enganosas.</p>
         <div class="card-expand-hint">
           <i class="fas fa-chevron-down"></i>
           <span class="hint-text"></span>
         </div>
         <div class="card-detail">
           <div class="card-detail-inner">
-            <strong>Que riesgo corres:</strong><br>
-            • Ransomware: encripta tus archivos y pide rescate<br>
-            • Troyanos: dan acceso remoto a tu dispositivo<br>
-            • Keyloggers: registran todo lo que escribes, incluidas contrasenas<br>
-            • Mineros cripto: usan tu PC para minar sin tu consentimiento<br><br>
-            <strong>La realidad:</strong> El 90% del software pirateado contiene algun tipo de malware. Lo "gratis" te puede costar todo.
+            <strong>Como reconocerlas:</strong><br>
+            • Aparecen como pop-ups en el navegador, no como notificaciones del sistema<br>
+            • Te urggen a hacer clic o descargar algo inmediatamente<br>
+            • Usan diseno que imita al antivirus real pero con diferencias sutiles<br>
+            • Te piden llamar a un numero de telefono o instalar un software<br><br>
+            <strong>Que hacer:</strong> Cierra la pestana. No llames al numero. No descargues nada. Ejecuta tu antivirus real si tienes duda.
           </div>
         </div>
       </div>
 
       <!-- Card 5 -->
-      <div class="risk-card reveal" onclick="toggleCard(this)">
-        <div class="danger-badge"><i class="fas fa-xmark"></i></div>
-        <div class="card-icon"><i class="fas fa-lock-open"></i></div>
-        <h3>Usar Contrasenas Debiles o Repetidas</h3>
-        <p>"123456", "contrasena" o tu fecha de nacimiento no son contrasenas: son invitaciones abiertas para que cualquier atacante entre a tus cuentas.</p>
+      <div class="caution-card reveal" onclick="toggleCard(this)">
+        <div class="warn-badge"><i class="fas fa-exclamation"></i></div>
+        <div class="card-icon"><i class="fas fa-download"></i></div>
+        <h3>Descargas de Fuentes No Verificadas</h3>
+        <p>Descargar software, apps o archivos de sitios que no son oficiales puede introducir malware en tu dispositivo.</p>
         <div class="card-expand-hint">
           <i class="fas fa-chevron-down"></i>
           <span class="hint-text"></span>
         </div>
         <div class="card-detail">
           <div class="card-detail-inner">
-            <strong>Las contrasenas mas peligrosas de 2024:</strong><br>
-            1. 123456<br>
-            2. admin<br>
-            3. contrasena<br>
-            4. 123456789<br>
-            5. password<br><br>
-            <strong>Por que repetir es fatal:</strong> Si un sitio es hackeado y usas la misma contrasena en tu email, banca y redes sociales, el atacante tiene acceso a TODO. Se llama "credential stuffing" y es automatizado.
+            <strong>Senales de precaucion:</strong><br>
+            • El software se ofrece gratis cuando normalmente es de pago<br>
+            • El sitio no es la pagina oficial del desarrollador<br>
+            • La descarga viene con programas adicionales "recomendados"<br>
+            • No hay opiniones verificables del producto<br><br>
+            <strong>Que hacer:</strong> Descarga solo de tiendas oficiales (Google Play, App Store, sitios del desarrollador). Si suena demasiado bueno para ser verdad, probablemente lo sea.
           </div>
         </div>
       </div>
 
       <!-- Card 6 -->
-      <div class="risk-card reveal" onclick="toggleCard(this)">
-        <div class="danger-badge"><i class="fas fa-xmark"></i></div>
-        <div class="card-icon"><i class="fas fa-user-slash"></i></div>
-        <h3>Ignorar Actualizaciones de Seguridad</h3>
-        <p>Posponer o desactivar las actualizaciones de tu sistema, navegador y aplicaciones deja vulnerabilidades abiertas que los atacantes explotan activamente.</p>
+      <div class="caution-card reveal" onclick="toggleCard(this)">
+        <div class="warn-badge"><i class="fas fa-exclamation"></i></div>
+        <div class="card-icon"><i class="fas fa-user-secret"></i></div>
+        <h3>Solicitudes de Informacion Inusuales</h3>
+        <p>Cualquier sitio, mensaje o persona que te pida datos personales, financieros o contrasenas por canales no habituales es sospechoso.</p>
         <div class="card-expand-hint">
           <i class="fas fa-chevron-down"></i>
           <span class="hint-text"></span>
         </div>
         <div class="card-detail">
           <div class="card-detail-inner">
-            <strong>Que pasa cuando no actualizas:</strong><br>
-            • Los atacantes conocen las vulnerabilidades parcheadas y buscan dispositivos que no se actualizaron<br>
-            • Un solo parche ignorado puede comprometer todo tu sistema<br>
-            • El ransomware WannaCry infecto 200,000 equipos en 150 paises explotando una vulnerabilidad ya parcheada<br><br>
-            <strong>Que actualizar SIEMPRE:</strong> Sistema operativo, navegador, antivirus, apps de banca, y cualquier software que conecte a internet.
+            <strong>Ejemplos comunes:</strong><br>
+            • Un correo de "tu banco" pidiendo que actualices tus datos por un enlace<br>
+            • Un mensaje de "soporte tecnico" pidiendo tu contrasena<br>
+            • Una encuesta que requiere tu numero de tarjeta<br>
+            • Un conocido que pide dinero por un mensaje con tono urgente<br><br>
+            <strong>Regla fundamental:</strong> Ninguna empresa legitima te pedira contrasenas o datos financieros por correo o mensaje. Ante la duda, contacta directamente a la empresa por su canal oficial.
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Danger signs row -->
+    <!-- Signs row -->
     <div class="signs-grid reveal">
       <div class="sign-item">
         <div class="sign-num">01</div>
-        <h4>ROBO DE IDENTIDAD</h4>
-        <p>Con tus datos personales, un delincuente puede abrir cuentas, solicitar creditos o cometer delitos a tu nombre.</p>
+        <h4>URGENCIA</h4>
+        <p>"Actua ahora o perdas tu cuenta" — la presion de tiempo es una tactica clasica de engano.</p>
       </div>
       <div class="sign-item">
         <div class="sign-num">02</div>
-        <h4>PERDIDA FINANCIERA</h4>
-        <p>Las estafas digitales pueden vaciar tu cuenta bancaria en minutos. El reembolso no siempre es posible.</p>
+        <h4>EXCESO DE OFERTAS</h4>
+        <p>"Has ganado un iPhone gratis" — si no participaste en nada, es probablemente un engano.</p>
       </div>
       <div class="sign-item">
         <div class="sign-num">03</div>
-        <h4>CHANTAJE DIGITAL</h4>
-        <p>El sextortion y ransomware usan tu informacion privada para extorsionarte bajo amenaza de publicarla.</p>
+        <h4>IDENTIDAD DUDOSA</h4>
+        <p>Remitentes que imitan empresas reales con direcciones alteradas o dominios falsos.</p>
       </div>
       <div class="sign-item">
         <div class="sign-num">04</div>
-        <h4>COMPROMISO TOTAL</h4>
-        <p>Una sola contrasena reutilizada puede dar acceso a todas tus cuentas en cadena. Es el efecto domino digital.</p>
+        <h4>FORMULARIOS EXTRA</h4>
+        <p>Paginas de login que aparecen de la nada o tienen campos que el sitio real no solicita.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SCAM ANATOMY -->
-<section id="scam">
+<!-- EMAIL ANALYZER -->
+<section id="email" class="email-section">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-tag">Como funciona una estafa</div>
-      <h2 class="section-title">Anatomia de una Estafa Digital</h2>
-      <p class="section-sub">Las estafas siguen un patron. Si lo reconoces a tiempo, puedes evitar caer en la trampa.</p>
+      <div class="section-tag">Herramienta interactiva</div>
+      <h2 class="section-title">Analizador de Correo Sospechoso</h2>
+      <p class="section-sub">Ingresa los datos de un correo que te parezca sospechoso y descubre si tiene senales de phishing.</p>
     </div>
-    <div class="scam-visual reveal">
-      <div class="scam-step">
-        <div class="step-icon"><i class="fas fa-crosshairs"></i></div>
-        <h4>1. SELECCION</h4>
-        <p>El estafador identifica victimas potenciales mediante datos publicos, listas de contactos o campañas masivas.</p>
+    <div class="email-box reveal">
+      <div class="email-header">
+        <div class="dot-row"><span></span><span></span><span></span></div>
+        <div class="email-title-bar">Simulador de Analisis de Correo</div>
       </div>
-      <div class="scam-arrow"><i class="fas fa-chevron-right"></i></div>
-      <div class="scam-step">
-        <div class="step-icon"><i class="fas fa-masks-theater"></i></div>
-        <h4>2. DISFRAZ</h4>
-        <p>Se hace pasar por una persona, empresa o institucion de confianza para ganar tu confianza rapidamente.</p>
+      <div class="email-body-area">
+        <div class="email-field">
+          <label>REMITENTE</label>
+          <input type="text" id="emailFrom" placeholder="Ej: soporte@banco-seguro-2024.com">
+        </div>
+        <div class="email-field">
+          <label>ASUNTO</label>
+          <input type="text" id="emailSubject" placeholder="Ej: URGENTE: Tu cuenta sera suspendida">
+        </div>
+        <div class="email-field">
+          <label>CONTENIDO DEL MENSAJE</label>
+          <textarea id="emailBody" placeholder="Pega aqui el contenido del correo sospechoso..."></textarea>
+        </div>
+        <button class="analyze-btn" onclick="analyzeEmail()">ANALIZAR CORREO</button>
+        <div class="email-result" id="emailResult"></div>
       </div>
-      <div class="scam-arrow"><i class="fas fa-chevron-right"></i></div>
-      <div class="scam-step">
-        <div class="step-icon"><i class="fas fa-sack-dollar"></i></div>
-        <h4>3. SOLICITUD</h4>
-        <p>Pide dinero, datos personales, acceso a tu dispositivo o que instales algo. Siempre con urgencia.</p>
-      </div>
-      <div class="scam-arrow"><i class="fas fa-chevron-right"></i></div>
-      <div class="scam-step">
-        <div class="step-icon"><i class="fas fa-explosion"></i></div>
-        <h4>4. DAÑO</h4>
-        <p>Una vez que cumples, el estafador desaparece. Tu dinero, datos o identidad quedan comprometidos.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- DAMAGE METER -->
-<section id="damage" class="quiz-section">
-  <div class="container">
-    <div class="section-header reveal">
-      <div class="section-tag">Simulador de riesgo</div>
-      <h2 class="section-title">Medidor de Daño Potencial</h2>
-      <p class="section-sub">Selecciona un escenario para ver que tan grave seria si cometes ese error.</p>
-    </div>
-    <div class="damage-box reveal">
-      <h3>Selecciona un Escenario</h3>
-      <p class="sub">Haz clic para ver el nivel de daño potencial</p>
-      <div class="scenario-btns" id="scenarioBtns">
-        <button class="scenario-btn" onclick="showDamage('pw-share')">
-          <span class="sc-icon"><i class="fas fa-share-nodes"></i></span>
-          Comparti mi contrasena con un amigo
-        </button>
-        <button class="scenario-btn" onclick="showDamage('same-pw')">
-          <span class="sc-icon"><i class="fas fa-repeat"></i></span>
-          Uso la misma contrasena en todos lados
-        </button>
-        <button class="scenario-btn" onclick="showDamage('click-link')">
-          <span class="sc-icon"><i class="fas fa-mouse-pointer"></i></span>
-          Hice clic en un enlace de un correo desconocido
-        </button>
-        <button class="scenario-btn" onclick="showDamage('public-wifi')">
-          <span class="sc-icon"><i class="fas fa-wifi"></i></span>
-          Hice una transferencia en WiFi publico sin VPN
-        </button>
-        <button class="scenario-btn" onclick="showDamage('personal-info')">
-          <span class="sc-icon"><i class="fas fa-id-card"></i></span>
-          Publique mi DNI y direccion en redes sociales
-        </button>
-        <button class="scenario-btn" onclick="showDamage('pirate')">
-          <span class="sc-icon"><i class="fas fa-skull"></i></span>
-          Descargue software pirateado de un sitio sospechoso
-        </button>
-      </div>
-      <div class="damage-result" id="damageResult"></div>
     </div>
 
     <!-- Stats -->
     <div class="stats-bar reveal">
       <div class="stat-item">
-        <div class="stat-num" data-target="2200">0</div>
-        <div class="stat-label">ciberataques ocurren cada dia</div>
+        <div class="stat-num" data-target="91">0</div>
+        <div class="stat-label">% de ciberataques empiezan con phishing</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num" data-target="43">0</div>
-        <div class="stat-label">% de ataques dirigidos a pequenas empresas</div>
+        <div class="stat-num" data-target="36">0</div>
+        <div class="stat-label">% de filtraciones involucran phishing</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num" data-target="8">0</div>
-        <div class="stat-label">millones de datos robados en 2024</div>
+        <div class="stat-num" data-target="74">0</div>
+        <div class="stat-label">% de organizaciones sufrieron phishing en 2024</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num" data-target="33">0</div>
-        <div class="stat-label">millones de perdida por estafas en 2024</div>
+        <div class="stat-num" data-target="3">0</div>
+        <div class="stat-label">millones de correos phishing enviados diariamente</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- QUIZ -->
-<section id="quiz">
+<!-- PHISHING EXPLAINED -->
+<section id="phishing">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-tag">Pon a prueba tu conocimiento</div>
-      <h2 class="section-title">Cuestionario de Riesgos</h2>
-      <p class="section-sub">Identifica los comportamientos peligrosos. Cada pregunta te ensenara algo nuevo.</p>
+      <div class="section-tag">Como funciona el ataque</div>
+      <h2 class="section-title">Anatomia del Phishing</h2>
+      <p class="section-sub">El phishing es la forma mas comun de engano digital. Entender como funciona es tu primera linea de defensa.</p>
     </div>
-    <div class="quiz-box reveal">
-      <div class="quiz-header">
-        <h3><i class="fas fa-brain"></i> Test de Seguridad</h3>
-        <div class="quiz-progress">
-          <span id="quizCounter">1/6</span>
-          <div class="quiz-progress-bar">
-            <div class="quiz-progress-fill" id="quizProgressFill" style="width:16.6%"></div>
-          </div>
-        </div>
+    <div class="phish-visual reveal">
+      <div class="phish-step">
+        <div class="step-icon"><i class="fas fa-user-tie"></i></div>
+        <h4>1. SELECCION</h4>
+        <p>El atacante elige a sus victimas y crea un mensaje que imita a una empresa o persona de confianza.</p>
       </div>
-      <div class="quiz-body" id="quizBody">
-        <!-- Se llena dinámicamente -->
+      <div class="phish-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="phish-step">
+        <div class="step-icon"><i class="fas fa-paper-plane"></i></div>
+        <h4>2. ENGAÑO</h4>
+        <p>Envia el mensaje con urgencia, miedo o una oferta irresistible para que actues sin pensar.</p>
       </div>
-      <div class="quiz-complete" id="quizComplete">
-        <div class="quiz-score" id="quizScoreDisplay"></div>
-        <div class="quiz-score-msg" id="quizScoreMsg"></div>
-        <button class="quiz-restart" onclick="restartQuiz()">REINTENTAR</button>
+      <div class="phish-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="phish-step">
+        <div class="step-icon"><i class="fas fa-hand-pointer"></i></div>
+        <h4>3. ACCION</h4>
+        <p>La victima hace clic en el enlace o descarga el archivo, ingresando a una pagina falsa.</p>
+      </div>
+      <div class="phish-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="phish-step">
+        <div class="step-icon"><i class="fas fa-skull-crossbones"></i></div>
+        <h4>4. ROBO</h4>
+        <p>Los datos ingresados en la pagina falsa van directamente al atacante, no al sitio legítimo.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PROTECTION TIMELINE -->
-<section id="protect">
+<!-- LINK CHECKER -->
+<section id="links" class="link-section">
   <div class="container">
     <div class="section-header reveal">
-      <div class="section-tag">Que hacer si cometiste un error</div>
-      <h2 class="section-title">Plan de Emergencia Digital</h2>
-      <p class="section-sub">Si ya cometiste alguno de estos errores, no todo esta perdido. Actua rapido siguiendo estos pasos.</p>
+      <div class="section-tag">Verificacion rapida</div>
+      <h2 class="section-title">Verificador de Enlaces</h2>
+      <p class="section-sub">Pega un enlace sospechoso para verificar si contiene patrones de URL peligrosos o enganosos.</p>
+    </div>
+    <div class="link-box reveal">
+      <h3><i class="fas fa-magnifying-glass"></i> Analizar Enlace</h3>
+      <p class="sub">Ejemplo: http://faceb00k-login-seguro.xyz/actualizar</p>
+      <div class="link-input-wrap">
+        <input type="text" id="linkInput" placeholder="Pega un enlace sospechoso aqui..." onkeydown="if(event.key==='Enter')checkLink()">
+        <button class="link-btn" onclick="checkLink()">ANALIZAR</button>
+      </div>
+      <div class="link-result" id="linkResult"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPS TIMELINE -->
+<section id="tips">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Buenas practicas</div>
+      <h2 class="section-title">Consejos ante la Precaucion</h2>
+      <p class="section-sub">Cuando detectes una senal de alerta, sigue estos pasos para proteger tu informacion.</p>
     </div>
     <div class="timeline">
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <h4>Cambia tus contrasenas inmediatamente</h4>
-        <p>Si compartiste o reutilizaste una contrasena, cambiala AHORA en todos los sitios donde la usabas. Empieza por tu email y banca.</p>
+        <h4>Detente y piensa antes de hacer clic</h4>
+        <p>La urgencia es una tactica. Si un mensaje te presiona para actuar rapido, es razon suficiente para detenerte. Respira, analiza y verifica.</p>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <h4>Activa la verificacion en dos pasos</h4>
-        <p>Si alguien tiene tu contrasena, el 2FA puede ser la barrera que les impida entrar. Activalo en todas tus cuentas importantes.</p>
+        <h4>Verifica el remitente por otro canal</h4>
+        <p>Si recibes un correo de tu banco que te pide algo, llama al numero oficial. Si un amigo te pide dinero por mensaje, confirmalo por otra via.</p>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <h4>Revisa tus cuentas bancarias</h4>
-        <p>Si hay transacciones que no reconoces, contacta a tu banco inmediatamente. La mayoria tiene un plazo para reportar fraudes.</p>
+        <h4>Inspecciona las URLs antes de entrar</h4>
+        <p>Pasa el cursor sobre los enlaces, revisa el dominio real y compara con el oficial. Un solo caracter diferente puede significar un sitio falso.</p>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <h4>Ejecuta un analisis completo de malware</h4>
-        <p>Si descargaste algo sospechoso, pasa tu antivirus en modo completo. Considera usar herramientas especializadas como Malwarebytes.</p>
+        <h4>No descargues archivos de fuentes dudosas</h4>
+        <p>Si no estas 100% seguro del origen, no lo descargues. Un archivo puede contener malware que comprometa todo tu dispositivo.</p>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <h4>Reporta la estafa o el ataque</h4>
-        <p>Informa a la plataforma, a tu banco y a las autoridades. En muchos paises existen lineas de denuncia de ciberdelitos. Tu reporte puede proteger a otros.</p>
+        <h4>Usa VPN en redes WiFi publicas</h4>
+        <p>Una VPN cifra tu trafico, haciendo casi imposible que alguien en la misma red pueda interceptar tus datos. Es una capa extra de proteccion esencial fuera de casa.</p>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <h4>Restaura tus dispositivos si es necesario</h4>
-        <p>Si el malware es persistente, la opcion mas segura es un reseteo de fabrica. Antes, asegurate de tener respaldos limpios de tus archivos importantes.</p>
+        <h4>Reporta los intentos de phishing</h4>
+        <p>Si detectas un correo o mensaje sospechoso, reportalo. Gmail, Outlook y la mayoria de plataformas tienen opciones para marcar como phishing y proteger a otros.</p>
       </div>
     </div>
   </div>
@@ -1448,10 +1379,11 @@
 <!-- FOOTER -->
 <footer>
   <div class="container">
-    <p>CYBERTHREAT &mdash; CONCIENCIA DE RIESGO DIGITAL &mdash; 2025</p>
+    <p>CYBERALERT &mdash; PRECAUCION DIGITAL &mdash; 2025</p>
   </div>
 </footer>
 
+<!-- TOAST CONTAINER -->
 <div class="toast-container" id="toastContainer"></div>
 
 <script>
@@ -1486,7 +1418,7 @@
     draw() {
       ctx.beginPath();
       ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(255,23,68,${this.opacity})`;
+      ctx.fillStyle = `rgba(255,214,0,${this.opacity})`;
       ctx.fill();
     }
   }
@@ -1503,7 +1435,7 @@
           ctx.beginPath();
           ctx.moveTo(particles[i].x, particles[i].y);
           ctx.lineTo(particles[j].x, particles[j].y);
-          ctx.strokeStyle = `rgba(255,23,68,${0.06 * (1 - dist / 140)})`;
+          ctx.strokeStyle = `rgba(255,214,0,${0.06 * (1 - dist / 140)})`;
           ctx.lineWidth = 0.5;
           ctx.stroke();
         }
@@ -1517,6 +1449,7 @@
     drawLines();
     requestAnimationFrame(animateParticles);
   }
+
   if (!prefersReduced) animateParticles();
 
   // ===== CURSOR GLOW =====
@@ -1529,232 +1462,261 @@
   // ===== CARD TOGGLE =====
   function toggleCard(card) {
     const wasActive = card.classList.contains('active');
-    document.querySelectorAll('.risk-card').forEach(c => c.classList.remove('active'));
+    document.querySelectorAll('.caution-card').forEach(c => c.classList.remove('active'));
     if (!wasActive) card.classList.add('active');
   }
 
-  // ===== DAMAGE METER =====
-  const scenarios = {
-    'pw-share': {
-      level: 'medium',
-      percent: 55,
-      color: '#ff8c00',
-      title: 'DAÑO MEDIO-ALTO',
-      text: '<strong>Tu cuenta esta en riesgo:</strong> Tu amigo puede no ser malintencionado, pero si su dispositivo esta infectado o si alguien accede a su informacion, tu cuenta queda expuesta. Cambia la contrasena inmediatamente y activa 2FA. Si usabas la misma en otros sitios, cambiala en TODOS.'
-    },
-    'same-pw': {
-      level: 'critical',
-      percent: 90,
-      color: '#ff1744',
-      title: 'DAÑO CRITICO',
-      text: '<strong>Riesgo extremo:</strong> Si UN solo sitio donde usas esa contrasena es hackeado, los atacantes probaran automaticamente esa combinacion en miles de sitios (credential stuffing). Tu email, banca, redes sociales: todo puede caer en cadena. Cambia TODAS tus contrasenas AHORA y usa un gestor.'
-    },
-    'click-link': {
-      level: 'medium',
-      percent: 50,
-      color: '#ff8c00',
-      title: 'DAÑO POTENCIAL MEDIO',
-      text: '<strong>Depende de lo que paso despues:</strong> Si solo visitaste la pagina pero no ingresaste datos, el riesgo es menor. Si completaste un formulario o descargaste algo, el riesgo es alto. Escanea tu dispositivo, cambia las contrasenas de las cuentas que hayas usado y monitorea actividad sospechosa.'
-    },
-    'public-wifi': {
-      level: 'critical',
-      percent: 85,
-      color: '#ff1744',
-      title: 'DAÑO CRITICO',
-      text: '<strong>Tu transaccion pudo ser interceptada:</strong> En WiFi abierto sin VPN, un atacante en la misma red puede capturar tus credenciales bancarias con un ataque Man-in-the-Middle. Contacta a tu banco inmediatamente, cambia tus claves y activa alertas de transacciones. Nunca repitas esto.'
-    },
-    'personal-info': {
-      level: 'critical',
-      percent: 95,
-      color: '#ff1744',
-      title: 'DAÑO CRITICO',
-      text: '<strong>Riesgo de robo de identidad:</strong> Con tu DNI y direccion, un delincuente puede abrir cuentas a tu nombre, solicitar creditos, cometer fraude fiscal o suplantar tu identidad en tramites gubernamentales. Elimina la publicacion inmediatamente, pon una alerta de fraude en tu nombre y monitoriza tu historial crediticio.'
-    },
-    'pirate': {
-      level: 'critical',
-      percent: 88,
-      color: '#ff1744',
-      title: 'DAÑO CRITICO',
-      text: '<strong>Tu dispositivo probablemente esta infectado:</strong> El 90% del software pirateado contiene malware: ransomware que encripta tus archivos, keyloggers que roban tus contrasenas, o troyanos que dan acceso remoto. Haz un analisis completo con antivirus, desconecta el dispositivo de internet y considera un reseteo de fabrica.'
-    }
-  };
+  // ===== EMAIL ANALYZER =====
+  function analyzeEmail() {
+    const from = document.getElementById('emailFrom').value.trim().toLowerCase();
+    const subject = document.getElementById('emailSubject').value.trim().toLowerCase();
+    const body = document.getElementById('emailBody').value.trim().toLowerCase();
+    const result = document.getElementById('emailResult');
 
-  function showDamage(key) {
-    const data = scenarios[key];
-    const result = document.getElementById('damageResult');
-    result.className = `damage-result show ${data.level}`;
-    result.innerHTML = `
-      <div class="damage-level ${data.level}-text"><i class="fas fa-${data.level === 'critical' ? 'skull-crossbones' : 'triangle-exclamation'}"></i> ${data.title}</div>
-      <div class="damage-bar"><div class="damage-bar-fill" style="width:0%;background:${data.color}"></div></div>
-      <div class="damage-text">${data.text}</div>
-    `;
-    // Animar la barra
-    setTimeout(() => {
-      result.querySelector('.damage-bar-fill').style.width = data.percent + '%';
-    }, 100);
-    showToast(`Escenario analizado: ${data.title}`, data.level === 'critical' ? 'fa-skull-crossbones' : 'fa-triangle-exclamation');
-  }
-
-  // ===== QUIZ =====
-  const quizData = [
-    {
-      question: 'Un amigo te pide la contrasena de tu cuenta de Netflix. Que haces?',
-      options: [
-        'Se la doy, es de confianza',
-        'Le doy una contrasena falsa',
-        'No la comparto y le sugiero crear su propia cuenta',
-        'La comparto pero la cambio despues'
-      ],
-      correct: 2,
-      explanation: 'Nunca compartas contrasenas, incluso con personas de confianza. Si su dispositivo es hackeado, tu cuenta queda expuesta. Lo correcto es no compartir y sugerir alternativas.'
-    },
-    {
-      question: 'Recibes un correo que dice "Tu cuenta bancaria sera suspendida en 24 horas, haz clic aqui para verificar". Que haces?',
-      options: [
-        'Hago clic rapido antes de que me suspendan',
-        'Llamo al numero que aparece en el correo',
-        'Elimino el correo y llamo a mi banco directamente',
-        'Reenvio el correo a mis contactos para avisarles'
-      ],
-      correct: 2,
-      explanation: 'Los bancos NUNCA te piden datos por correo. La urgencia es una tactica de phishing. Siempre contacta a tu banco por su canal oficial (telefono en la tarjeta o web oficial).'
-    },
-    {
-      question: 'Para tu nueva cuenta, cual de estas contrasenas es la MAS segura?',
-      options: [
-        'MiNombre1990',
-        '123456789',
-        'Kx9$mP2!vL7@nQ4w',
-        'contrasena-segura'
-      ],
-      correct: 2,
-      explanation: 'Una contrasena segura tiene 12+ caracteres, mezcla mayusculas, minusculas, numeros y simbolos, y no contiene palabras del diccionario ni datos personales.'
-    },
-    {
-      question: 'Estas en una cafeteria con WiFi publico. Necesitas revisar tu banca en linea. Que haces?',
-      options: [
-        'Entro directamente, total mi banco usa HTTPS',
-        'Uso una VPN antes de acceder a mi banca',
-        'Espero a llegar a casa para revisar mi cuenta',
-        'Pido la contrasena del WiFi al personal para que sea mas seguro'
-      ],
-      correct: 1,
-      explanation: 'Aunque HTTPS ayuda, una VPN cifra TODO tu trafico y es la unica forma segura de acceder a datos sensibles en WiFi publico. La opcion mas segura siempre es esperar a una red de confianza.'
-    },
-    {
-      question: 'Un sitio web te ofrece un software de pago completamente gratis. Que es lo mas probable?',
-      options: [
-        'Es una promocion legitima',
-        'Probablemente contiene malware',
-        'Es el mismo software pero sin soporte tecnico',
-        'Es legal si lo descargas para uso personal'
-      ],
-      correct: 1,
-      explanation: 'El 90% del software pirata contiene malware: keyloggers, ransomware, troyanos. Si suena demasiado bueno para ser verdad, probablemente sea una trampa. Descarga solo de fuentes oficiales.'
-    },
-    {
-      question: 'Alguien te escribe por Instagram diciendo que eres el ganador de un sorteo que no recuerdas haber participado. Te pide tus datos bancarios para depositar el premio. Que haces?',
-      options: [
-        'Le doy mis datos, quiero mi premio',
-        'Le pregunto mas detalles para verificar',
-        'Lo reporto como estafa y bloqueo al usuario',
-        'Comparto la noticia con amigos para que tambien participen'
-      ],
-      correct: 2,
-      explanation: 'Si no participaste en nada, es una estafa. Nunca dan premios pidiendo datos bancarios. Reporta, bloquea y no respondas. Compartir la "noticia" podria hacer que otros caigan en la trampa.'
-    }
-  ];
-
-  let currentQ = 0;
-  let score = 0;
-
-  function renderQuestion() {
-    const q = quizData[currentQ];
-    const body = document.getElementById('quizBody');
-    document.getElementById('quizCounter').textContent = `${currentQ + 1}/${quizData.length}`;
-    document.getElementById('quizProgressFill').style.width = ((currentQ + 1) / quizData.length * 100) + '%';
-
-    const letters = ['A', 'B', 'C', 'D'];
-    body.innerHTML = `
-      <div class="quiz-question">${q.question}</div>
-      <div class="quiz-options">
-        ${q.options.map((opt, i) => `
-          <div class="quiz-option" onclick="answerQuestion(${i})">
-            <span class="opt-letter">${letters[i]}</span>
-            <span>${opt}</span>
-          </div>
-        `).join('')}
-      </div>
-      <div class="quiz-feedback" id="quizFeedback"></div>
-      <button class="quiz-next" id="quizNext" onclick="nextQuestion()">SIGUIENTE <i class="fas fa-arrow-right"></i></button>
-    `;
-  }
-
-  function answerQuestion(index) {
-    const q = quizData[currentQ];
-    const options = document.querySelectorAll('.quiz-option');
-    const feedback = document.getElementById('quizFeedback');
-    const nextBtn = document.getElementById('quizNext');
-
-    // Deshabilitar todas
-    options.forEach((opt, i) => {
-      opt.classList.add('disabled');
-      if (i === q.correct) opt.classList.add('correct');
-      if (i === index && i !== q.correct) opt.classList.add('wrong');
-    });
-
-    if (index === q.correct) {
-      score++;
-      feedback.className = 'quiz-feedback show correct-fb';
-      feedback.innerHTML = `<i class="fas fa-check-circle"></i> Correcto. ${q.explanation}`;
-    } else {
-      feedback.className = 'quiz-feedback show wrong-fb';
-      feedback.innerHTML = `<i class="fas fa-times-circle"></i> Incorrecto. ${q.explanation}`;
+    if (!from && !subject && !body) {
+      showToast('Completa al menos un campo para analizar', 'fa-circle-exclamation');
+      return;
     }
 
-    nextBtn.classList.add('show');
-  }
+    const warnings = [];
+    let score = 0; // higher = more suspicious
 
-  function nextQuestion() {
-    currentQ++;
-    if (currentQ >= quizData.length) {
-      // Mostrar resultado
-      document.getElementById('quizBody').style.display = 'none';
-      const complete = document.getElementById('quizComplete');
-      complete.classList.add('show');
+    // Analizar remitente
+    if (from) {
+      // Dominios sospechosos
+      const suspiciousPatterns = [
+        { regex: /-\d{4}/, text: 'El remitente contiene un anio en el dominio, comun en phishing', weight: 2 },
+        { regex: /-segur[oa]/, text: 'El dominio incluye "seguro/a", tactica comun para generar confianza', weight: 2 },
+        { regex: /-verifica/, text: 'El dominio incluye "verifica", usado en phishing de cuentas', weight: 2 },
+        { regex: /\.xyz|\.top|\.click|\.buzz|\.loan/, text: 'Extension de dominio frecuentemente usada en phishing (.xyz, .top, .click)', weight: 3 },
+        { regex: /0/, text: 'El dominio contiene ceros que podrian reemplazar letras (ej: 0 por o)', weight: 1 },
+      ];
 
-      const pct = Math.round((score / quizData.length) * 100);
-      const scoreDisplay = document.getElementById('quizScoreDisplay');
-      const scoreMsg = document.getElementById('quizScoreMsg');
+      suspiciousPatterns.forEach(p => {
+        if (p.regex.test(from)) {
+          warnings.push({ text: p.text, weight: p.weight });
+          score += p.weight;
+        }
+      });
 
-      if (pct >= 80) {
-        scoreDisplay.style.color = '#00ff41';
-        scoreDisplay.textContent = `${score}/${quizData.length}`;
-        scoreMsg.textContent = 'Excelente. Tienes un buen conocimiento de seguridad digital.';
-      } else if (pct >= 50) {
-        scoreDisplay.style.color = '#ffd600';
-        scoreDisplay.textContent = `${score}/${quizData.length}`;
-        scoreMsg.textContent = 'Buen intento, pero aun hay riesgos que no detectas. Repasa el contenido.';
-      } else {
-        scoreDisplay.style.color = 'var(--red1)';
-        scoreDisplay.textContent = `${score}/${quizData.length}`;
-        scoreMsg.textContent = 'Estas expuesto a riesgos graves. Estudia esta pagina con atencion antes de conectarte.';
+      // Verificar si el dominio parece legitimo
+      const commonDomains = ['gmail.com', 'outlook.com', 'hotmail.com', 'yahoo.com', 'icloud.com'];
+      const domain = from.split('@')[1];
+      if (domain && !commonDomains.includes(domain)) {
+        // Chequear si imita una empresa conocida
+        const fakeBrands = ['banco', 'paypal', 'amazon', 'apple', 'microsoft', 'google', 'netflix', 'facebook'];
+        fakeBrands.forEach(brand => {
+          if (from.includes(brand) && !from.includes(brand + '.com') && !from.includes(brand + '.es')) {
+            warnings.push({ text: `El remitente pretende ser "${brand}" pero el dominio no es oficial`, weight: 3 });
+            score += 3;
+          }
+        });
       }
-    } else {
-      renderQuestion();
     }
+
+    // Analizar asunto
+    if (subject) {
+      const subjectPatterns = [
+        { regex: /urgente|urgent/, text: 'El asunto usa urgencia para presionarte', weight: 2 },
+        { regex: /suspendi|bloquead|cancelad|desactivad/, text: 'El asunto amenaza con suspender o bloquear tu cuenta', weight: 2 },
+        { regex: /verifica|confirmar|actualizar/, text: 'El asunto te pide verificar, confirmar o actualizar datos', weight: 1 },
+        { regex: /premio|ganaste|ganador|felicit/, text: 'El asunto te ofrece un premio o recompensa inesperada', weight: 2 },
+        { regex: /gratis|free|oferta/, text: 'El asunto promete algo gratis o una oferta irresistible', weight: 1 },
+        { regex: /!!+/, text: 'El asunto usa multiples signos de exclamacion para generar urgencia', weight: 1 },
+      ];
+
+      subjectPatterns.forEach(p => {
+        if (p.regex.test(subject)) {
+          warnings.push({ text: p.text, weight: p.weight });
+          score += p.weight;
+        }
+      });
+    }
+
+    // Analizar contenido
+    if (body) {
+      const bodyPatterns = [
+        { regex: /contrasena|password|clave/, text: 'El mensaje menciona contrasenas', weight: 2 },
+        { regex: /tarjeta|card|cuenta bancaria/, text: 'El mensaje solicita informacion financiera', weight: 3 },
+        { regex: /clic|click|haz clic|pulsa aqui/, text: 'El mensaje te pide hacer clic en un enlace', weight: 1 },
+        { regex: /http:\/\//, text: 'El mensaje contiene un enlace HTTP (no cifrado)', weight: 2 },
+        { regex: /bit\.ly|tinyurl|t\.co/, text: 'El mensaje usa URLs acortadas que ocultan el destino real', weight: 2 },
+        { regex: /24 horas|48 horas|inmediatamente|ya mismo/, text: 'El mensaje impone un plazo urgente', weight: 2 },
+        { regex: /no respondas|no reenvies/, text: 'El mensaje te pide no responder o verificar', weight: 1 },
+        { regex: /datos personales|informacion personal/, text: 'El mensaje solicita datos personales', weight: 2 },
+      ];
+
+      bodyPatterns.forEach(p => {
+        if (p.regex.test(body)) {
+          warnings.push({ text: p.text, weight: p.weight });
+          score += p.weight;
+        }
+      });
+    }
+
+    // Determinar nivel
+    let level, levelClass, icon;
+    if (score >= 8) {
+      level = 'ALTA PROBABILIDAD DE PHISHING';
+      levelClass = 'caution';
+      icon = 'fa-triangle-exclamation';
+    } else if (score >= 3) {
+      level = 'SOSPECHOSO — PRECAUCION';
+      levelClass = 'caution';
+      icon = 'fa-exclamation-circle';
+    } else {
+      level = 'SIN SENALES SIGNIFICATIVAS';
+      levelClass = 'clean';
+      icon = 'fa-check-circle';
+    }
+
+    const textClass = levelClass === 'clean' ? 'clean-text' : 'caution-text';
+
+    let resultHTML = `
+      <div class="result-header ${textClass}"><i class="fas ${icon}"></i> ${level}</div>
+      <div class="result-body">
+    `;
+
+    if (warnings.length > 0) {
+      resultHTML += `<p><strong>Senales detectadas (${warnings.length}):</strong></p><ul>`;
+      warnings.forEach(w => {
+        const wColor = w.weight >= 3 ? '#ff4444' : w.weight >= 2 ? 'var(--yellow1)' : 'var(--text)';
+        resultHTML += `<li><i class="fas ${w.weight >= 2 ? 'fa-exclamation-triangle' : 'fa-info-circle'}" style="color:${wColor}"></i> ${w.text}</li>`;
+      });
+      resultHTML += `</ul>`;
+    } else {
+      resultHTML += `<p>No se detectaron patrones de phishing obvios. Sin embargo, siempre verifica la autenticidad del remitente.</p>`;
+    }
+
+    resultHTML += `</div>`;
+    result.className = `email-result show ${levelClass}`;
+    result.innerHTML = resultHTML;
+
+    showToast(`Correo analizado: ${level}`, icon);
   }
 
-  function restartQuiz() {
-    currentQ = 0;
-    score = 0;
-    document.getElementById('quizBody').style.display = '';
-    document.getElementById('quizComplete').classList.remove('show');
-    renderQuestion();
-  }
+  // ===== LINK CHECKER =====
+  function checkLink() {
+    const input = document.getElementById('linkInput').value.trim();
+    const result = document.getElementById('linkResult');
 
-  // Iniciar quiz
-  renderQuestion();
+    if (!input) {
+      showToast('Pega un enlace para analizar', 'fa-circle-exclamation');
+      return;
+    }
+
+    let url;
+    try {
+      if (!input.startsWith('http://') && !input.startsWith('https://')) {
+        url = new URL('http://' + input);
+      } else {
+        url = new URL(input);
+      }
+    } catch (e) {
+      result.className = 'link-result show danger';
+      result.innerHTML = `
+        <div class="result-header danger-text" style="color:#ff4444"><i class="fas fa-circle-xmark"></i> URL Invalida</div>
+        <div class="result-body"><p>La direccion ingresada no es una URL valida.</p></div>
+      `;
+      return;
+    }
+
+    const hostname = url.hostname;
+    const protocol = url.protocol;
+    const checks = [];
+    let score = 0;
+
+    // HTTP sin S
+    if (protocol === 'http:') {
+      checks.push({ pass: false, text: 'Usa HTTP en lugar de HTTPS — la conexion no esta cifrada', severity: 'high' });
+      score += 3;
+    } else {
+      checks.push({ pass: true, text: 'Usa HTTPS — conexion cifrada' });
+    }
+
+    // TLD sospechoso
+    const suspiciousTLDs = ['.xyz', '.top', '.click', '.buzz', '.loan', '.gq', '.ml', '.cf', '.tk'];
+    const tldSuspicious = suspiciousTLDs.some(tld => hostname.endsWith(tld));
+    if (tldSuspicious) {
+      checks.push({ pass: false, text: `TLD sospechoso (${hostname.split('.').pop()}) — frecuentemente usado en phishing`, severity: 'high' });
+      score += 3;
+    }
+
+    // Numeros reemplazando letras
+    if (/[0-9]/.test(hostname.replace(/\./g, ''))) {
+      const brandImitations = ['faceb00k', 'g00gle', 'amaz0n', 'paypa1', 'netfl1x', 'app1e', 'micr0soft'];
+      const matched = brandImitations.find(b => hostname.includes(b));
+      if (matched) {
+        checks.push({ pass: false, text: `Imitacion de marca detectada: "${matched}" usa numeros en lugar de letras`, severity: 'high' });
+        score += 4;
+      } else {
+        checks.push({ pass: false, text: 'El dominio contiene numeros, podria estar imitando otro sitio', severity: 'medium' });
+        score += 1;
+      }
+    }
+
+    // Guiones multiples
+    if ((hostname.match(/-/g) || []).length >= 2) {
+      checks.push({ pass: false, text: 'Multiples guiones en el dominio — patron comun en sitios de phishing', severity: 'medium' });
+      score += 2;
+    }
+
+    // Subdominios sospechosos
+    const parts = hostname.split('.');
+    if (parts.length > 3) {
+      checks.push({ pass: false, text: 'Multiples subdominios — podria estar ocultando el dominio real', severity: 'medium' });
+      score += 1;
+    }
+
+    // Palabras de engano
+    const deceitWords = ['login', 'signin', 'verify', 'secure', 'account', 'update', 'confirm', 'banco', 'seguro', 'verifica'];
+    const hasDeceit = deceitWords.some(w => hostname.includes(w));
+    if (hasDeceit && score > 0) {
+      checks.push({ pass: false, text: 'El dominio contiene palabras usadas en phishing (login, verify, secure...)', severity: 'medium' });
+      score += 1;
+    }
+
+    // Si es un dominio conocido y seguro
+    const safeDomains = ['google.com', 'github.com', 'microsoft.com', 'apple.com', 'amazon.com', 'wikipedia.org', 'youtube.com'];
+    const isKnown = safeDomains.some(d => hostname === d || hostname === 'www.' + d);
+    if (isKnown && score === 0) {
+      checks.push({ pass: true, text: 'Dominio reconocido y confiable' });
+      score = 0;
+    }
+
+    let level, levelClass, icon, textClass;
+    if (score === 0) {
+      level = 'ENLACE SIN SENALES DE PELIGRO';
+      levelClass = 'safe';
+      icon = 'fa-check-circle';
+      textClass = 'safe-text';
+    } else if (score <= 2) {
+      level = 'PRECAUCION — SENALES LEVES';
+      levelClass = 'warning';
+      icon = 'fa-exclamation-circle';
+      textClass = 'caution-text';
+    } else {
+      level = 'ALERTA — POSIBLE ENLACE PELIGROSO';
+      levelClass = 'danger';
+      icon = 'fa-triangle-exclamation';
+      textClass = 'danger-text';
+    }
+
+    const colorMap = { safe: '#00ff41', warning: 'var(--yellow1)', danger: '#ff4444' };
+
+    result.className = `link-result show ${levelClass}`;
+    result.innerHTML = `
+      <div class="result-header ${textClass}" style="color:${colorMap[levelClass]}"><i class="fas ${icon}"></i> ${level}</div>
+      <div class="result-body">
+        <p><strong>Dominio analizado:</strong> ${hostname}</p>
+        <ul>
+          ${checks.map(c => `<li><i class="fas ${c.pass ? 'fa-check-circle' : 'fa-times-circle'}" style="color:${c.pass ? '#00ff41' : c.severity === 'high' ? '#ff4444' : 'var(--yellow1)'}"></i> ${c.text}</li>`).join('')}
+        </ul>
+      </div>
+    `;
+
+    showToast(`Enlace analizado: ${level}`, icon);
+  }
 
   // ===== TOAST =====
   function showToast(message, icon) {
@@ -1794,7 +1756,7 @@
           const timer = setInterval(() => {
             current += increment;
             if (current >= target) { current = target; clearInterval(timer); }
-            num.textContent = Math.floor(current).toLocaleString();
+            num.textContent = Math.floor(current) + '%';
           }, 25);
         });
       }
@@ -1811,9 +1773,9 @@
     });
   });
 
-  // ===== 3D TILT =====
+  // ===== 3D TILT ON CARDS =====
   if (!prefersReduced) {
-    document.querySelectorAll('.risk-card').forEach(card => {
+    document.querySelectorAll('.caution-card').forEach(card => {
       card.addEventListener('mousemove', e => {
         const rect = card.getBoundingClientRect();
         const x = e.clientX - rect.left;
@@ -1828,7 +1790,7 @@
 
   // Toast de bienvenida
   setTimeout(() => {
-    showToast('Alerta de riesgo critico activada', 'fa-skull-crossbones');
+    showToast('Sistema de alerta activado', 'fa-triangle-exclamation');
   }, 1500);
 </script>
 
